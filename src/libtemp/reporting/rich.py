@@ -2,7 +2,10 @@
 logger, which writes through the console of the display."""
 
 import itertools
-from logging import Logger as StandardLogger, getLogger
+from logging import (
+    Logger as StandardLogger,
+    getLogger,
+)
 from types import TracebackType
 from typing import (
     Final,

@@ -7,7 +7,10 @@ command runs, so that ``--help`` stays fast.
 
 import click
 
-from libtemp.cli.options import resolve_log_level, verbose_option
+from libtemp.cli.options import (
+    resolve_log_level,
+    verbose_option,
+)
 
 
 @click.group(name="examples")

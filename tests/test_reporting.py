@@ -6,7 +6,10 @@ import pytest
 from rich.console import Console
 
 from libtemp.math import add_all
-from libtemp.ports import LogLevel, Reporter
+from libtemp.ports import (
+    LogLevel,
+    Reporter,
+)
 from libtemp.reporting import RichReporter
 
 

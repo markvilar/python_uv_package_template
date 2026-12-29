@@ -5,7 +5,10 @@ from pathlib import Path
 import pytest
 from pydantic import ValidationError
 
-from libtemp.environment import find_env_file, load_environment
+from libtemp.environment import (
+    find_env_file,
+    load_environment,
+)
 
 EXAMPLE_FILE = Path(__file__).parents[1] / ".env.example"
 

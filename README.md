@@ -36,6 +36,9 @@ uv run <script>
 # Invoke ruff check
 uv run ruff check .
 
+# Invoke ruff check and fix what it can, such as the sorting of imports
+uv run ruff check --fix .
+
 # Invoke ruff format
 uv run ruff format .
 
