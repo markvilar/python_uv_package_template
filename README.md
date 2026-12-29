@@ -1,6 +1,8 @@
 # Python Project Template - UV
 
-![ci](https://github.com/markvilar/python_uv_template/actions/workflows/ubuntu.yml/badge.svg)
+![build-ubuntu](https://github.com/markvilar/python_uv_template/actions/workflows/build-ubuntu.yml/badge.svg)
+![build-windows](https://github.com/markvilar/python_uv_template/actions/workflows/build-windows.yml/badge.svg)
+![build-macos](https://github.com/markvilar/python_uv_template/actions/workflows/build-macos.yml/badge.svg)
 
 A template repository for python packages with integration of [the uv package manager](https://docs.astral.sh/uv/).
 
