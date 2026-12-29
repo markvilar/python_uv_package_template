@@ -1,6 +1,9 @@
 """Test module for math functions."""
 
-from libtemp.math import add, multiply
+from libtemp.math import (
+    add,
+    multiply,
+)
 
 
 def test_add() -> None:

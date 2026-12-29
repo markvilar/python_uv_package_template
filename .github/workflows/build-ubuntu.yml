@@ -1,4 +1,4 @@
-name: ubuntu
+name: build-ubuntu
 
 on: [push, pull_request]
 
@@ -12,10 +12,10 @@ jobs:
 
     steps:
     - uses: actions/checkout@v4
-    - name: Set up Python 3.12
+    - name: Set up Python 3.15
       uses: actions/setup-python@v5
       with:
-        python-version: "3.12"
+        python-version: "3.15"
 
     - name: Install uv with caching
       uses: astral-sh/setup-uv@v4
@@ -32,7 +32,7 @@ jobs:
       run: uv run ruff check src/ tests/
   
     - name: Run ruff format
-      run: uv run ruff format src/ tests/
+      run: uv run ruff format --check src/ tests/
      
     - name: Run mypy
       run: uv run mypy src/ tests/
