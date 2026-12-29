@@ -22,7 +22,7 @@ dev = [
     "mypy>=2.1.0",
     "pytest>=8.3.4",
     "pytest-xdist>=3.9.0",
-    "ruff>=0.8.3",
+    "ruff>=0.17.8",
 ]
 
 [project.scripts]
@@ -41,10 +41,13 @@ packages = ["src/libtemp", "scripts"]
 package = true
 
 [tool.ruff]
-line-length = 80
+line-length = 88
 
 [tool.ruff.lint]
-extend-select = ["I"] # sort imports, and merge those from the same module
+extend-select = [
+    "ANN", # require type annotations of arguments and return types
+    "I", # sort imports, and merge those from the same module
+]
 
 [tool.ruff.lint.isort]
 # One statement per module, also for the names imported with an alias.

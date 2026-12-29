@@ -43,12 +43,8 @@ class EnvironmentDirectories(BaseSettings):
     )
 
     data: Path | None = Field(default=None, validation_alias="LIBTEMP_DATA_DIR")
-    cache: Path | None = Field(
-        default=None, validation_alias="LIBTEMP_CACHE_DIR"
-    )
-    output: Path | None = Field(
-        default=None, validation_alias="LIBTEMP_OUTPUT_DIR"
-    )
+    cache: Path | None = Field(default=None, validation_alias="LIBTEMP_CACHE_DIR")
+    output: Path | None = Field(default=None, validation_alias="LIBTEMP_OUTPUT_DIR")
 
 
 class EnvironmentLogging(BaseSettings):
@@ -64,9 +60,7 @@ class EnvironmentLogging(BaseSettings):
         env_file=ENV_FILE_NAME, extra="ignore", env_ignore_empty=True
     )
 
-    level: LogLevel = Field(
-        default="INFO", validation_alias="LIBTEMP_LOG_LEVEL"
-    )
+    level: LogLevel = Field(default="INFO", validation_alias="LIBTEMP_LOG_LEVEL")
 
 
 class Environment(BaseModel):

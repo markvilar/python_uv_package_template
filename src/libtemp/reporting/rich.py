@@ -42,9 +42,7 @@ class RichLogger(Logger):
     diagnostics of Python's logging never reach it.
     """
 
-    def __init__(
-        self, console: Console, min_level: LogLevel = LogLevel.INFO
-    ) -> None:
+    def __init__(self, console: Console, min_level: LogLevel = LogLevel.INFO) -> None:
         """
         Create a logger that writes the lines at or above a level to a console.
 
@@ -172,9 +170,7 @@ class RichReporter(Reporter):
         """The logger of the reporter, which writes above the live display."""
         return self._logger
 
-    def add_task(
-        self, description: str, total: int | None = None
-    ) -> ProgressTaskID:
+    def add_task(self, description: str, total: int | None = None) -> ProgressTaskID:
         """
         Add a progress task at the end of the live display.
 
