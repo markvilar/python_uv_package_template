@@ -229,5 +229,5 @@ class RichReporter(Reporter):
 _LOGGER_NAME_PREFIX: Final[str] = "libtemp.reporting.rich"
 """The prefix of the names of the standard loggers of the rich loggers."""
 
-_logger_ids: Final["itertools.count[int]"] = itertools.count()
+_logger_ids: Final[itertools.count[int]] = itertools.count()
 """The ids that give each rich logger a standard logger of its own."""

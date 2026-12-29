@@ -122,7 +122,7 @@ class Reporter(Protocol):
             self.remove_task(task)
 
     @staticmethod
-    def silent() -> "Reporter":
+    def silent() -> Reporter:
         """
         Return the reporter that shows nothing, the default reporter.
 
