@@ -477,7 +477,7 @@ wheels = [
 ]
 
 [[package]]
-name = "python-uv-template"
+name = "python-uv-package-template"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [

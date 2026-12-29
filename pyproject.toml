@@ -1,7 +1,7 @@
 [project]
-name = "python_uv_template"
+name = "python_uv_package_template"
 version = "0.1.0"
-description = "A template repository for Python packages with uv package manager integration."
+description = "A template repository for single-package Python projects with uv."
 readme = "README.md"
 authors = [
     { name = "Martin Kvisvik Larsen", email = "martin.kvisvik.larsen@hotmail.com" }
