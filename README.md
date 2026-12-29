@@ -1,10 +1,11 @@
-# Python Project Template - UV
+# Python Package Template - UV
 
-![build-ubuntu](https://github.com/markvilar/python_uv_template/actions/workflows/build-ubuntu.yml/badge.svg)
-![build-windows](https://github.com/markvilar/python_uv_template/actions/workflows/build-windows.yml/badge.svg)
-![build-macos](https://github.com/markvilar/python_uv_template/actions/workflows/build-macos.yml/badge.svg)
+![build-ubuntu](https://github.com/markvilar/python_uv_package_template/actions/workflows/build-ubuntu.yml/badge.svg)
+![build-windows](https://github.com/markvilar/python_uv_package_template/actions/workflows/build-windows.yml/badge.svg)
+![build-macos](https://github.com/markvilar/python_uv_package_template/actions/workflows/build-macos.yml/badge.svg)
 
-A template repository for python packages with integration of [the uv package manager](https://docs.astral.sh/uv/).
+A template repository for single-package python projects, with integration of [the uv package manager](https://docs.astral.sh/uv/). The repository
+holds one package, and is not a uv workspace.
 
 
 ### Getting started
