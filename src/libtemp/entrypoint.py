@@ -3,7 +3,7 @@
 from .common import print_hello_to
 
 
-def main():
+def main() -> None:
     """Main function for the entrypoint."""
     print_hello_to("world!")
 

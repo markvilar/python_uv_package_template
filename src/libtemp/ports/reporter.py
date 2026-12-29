@@ -35,9 +35,7 @@ class Reporter(Protocol):
         """The logger of the reporter's lines of text."""
         ...
 
-    def add_task(
-        self, description: str, total: int | None = None
-    ) -> ProgressTaskID:
+    def add_task(self, description: str, total: int | None = None) -> ProgressTaskID:
         """
         Add a progress task at the end of the list.
 
@@ -149,9 +147,7 @@ class _SilentReporter(Reporter):
         """The silent logger, which drops every line."""
         return Logger.silent()
 
-    def add_task(
-        self, description: str, total: int | None = None
-    ) -> ProgressTaskID:
+    def add_task(self, description: str, total: int | None = None) -> ProgressTaskID:
         """Return the id 0, and keep no task."""
         return 0
 

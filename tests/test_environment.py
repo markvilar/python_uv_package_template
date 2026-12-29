@@ -14,9 +14,7 @@ EXAMPLE_FILE = Path(__file__).parents[1] / ".env.example"
 
 
 @pytest.fixture(autouse=True)
-def isolated_environment(
-    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
-) -> None:
+def isolated_environment(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
     """Runs each test in an empty directory without the variables set."""
     for name in ("DATA_DIR", "CACHE_DIR", "OUTPUT_DIR", "LOG_LEVEL"):
         monkeypatch.delenv(f"LIBTEMP_{name}", raising=False)

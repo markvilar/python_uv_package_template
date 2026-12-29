@@ -25,9 +25,7 @@ def find_env_file(env_file: Path | None = None) -> Path | None:
     """
     if env_file is not None:
         if not env_file.is_file():
-            raise FileNotFoundError(
-                f"the .env file {str(env_file)!r} does not exist"
-            )
+            raise FileNotFoundError(f"the .env file {str(env_file)!r} does not exist")
         return env_file.resolve()
     directory: Path = Path.cwd()
     for candidate in (directory, *directory.parents):

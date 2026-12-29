@@ -10,8 +10,8 @@ from .math import (
 )
 
 __all__ = [
-    "print_hello_to",
-    "print_hello_from",
     "add",
     "multiply",
+    "print_hello_from",
+    "print_hello_to",
 ]

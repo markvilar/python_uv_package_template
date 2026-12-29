@@ -20,9 +20,7 @@ def greet(subject: str) -> None:
     print_hello_to(subject)
 
 
-def sum_values(
-    values: Sequence[float], min_level: LogLevel = LogLevel.INFO
-) -> None:
+def sum_values(values: Sequence[float], min_level: LogLevel = LogLevel.INFO) -> None:
     """
     Prints the sum of values to stdout. The progress and the log lines go to
     stderr, so that the result can be piped.

@@ -47,8 +47,7 @@ def test_rich_logger_filters_by_level() -> None:
 def test_track_task_removes_task_on_exception() -> None:
     """Unit test for the removal of a task when its block fails."""
     reporter, _ = _build_reporter(LogLevel.INFO)
-    with pytest.raises(ValueError):
-        with reporter.track_task("Failing", total=1) as task:
-            raise ValueError
+    with pytest.raises(ValueError), reporter.track_task("Failing", total=1) as task:
+        raise ValueError
     with pytest.raises(KeyError):
         reporter.update(task, advance=1)

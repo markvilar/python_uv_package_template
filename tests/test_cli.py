@@ -9,9 +9,7 @@ from libtemp.cli.entrypoint import cli
 
 
 @pytest.fixture(autouse=True)
-def isolated_environment(
-    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
-) -> None:
+def isolated_environment(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
     """Runs each test without a .env file or a log level set."""
     monkeypatch.delenv("LIBTEMP_LOG_LEVEL", raising=False)
     monkeypatch.chdir(tmp_path)
