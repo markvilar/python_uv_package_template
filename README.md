@@ -46,6 +46,36 @@ uv run pytest
 uv run pytest -n 0
 ```
 
+#### Environment variables
+
+Environment variables are declared as typed settings in `libtemp.environment`, using
+[pydantic-settings](https://docs.pydantic.dev/latest/concepts/pydantic_settings/), and
+machine-specific values are kept in a `.env` file:
+
+```shell
+# Create a local .env file, which is ignored by git
+cp .env.example .env
+```
+
+```python
+from libtemp.environment import load_environment
+
+environment = load_environment()
+environment.directories.data
+environment.logging.level
+```
+
+Conventions:
+
+- Read variables only through `load_environment`, not `os.environ`. Call it in entrypoints and
+  scripts, and pass the values on as arguments.
+- Group related variables in a `BaseSettings` class, and compose the groups in `Environment`.
+- Give each field an explicit `validation_alias` with the project prefix, e.g. `LIBTEMP_DATA_DIR`.
+  Rename the prefix along with the package when using this template.
+- Document every variable in `.env.example`. Never commit `.env`.
+- The nearest `.env` file, from the working directory upwards, is used. Process environment
+  variables take precedence over it, and relative paths are resolved against its directory.
+
 
 ### Other uses
 
