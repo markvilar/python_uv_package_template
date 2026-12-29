@@ -36,8 +36,14 @@ uv run ruff check .
 # Invoke ruff format
 uv run ruff format .
 
-# Invoke pytest
+# Invoke mypy
+uv run mypy src/ tests/
+
+# Invoke pytest, in parallel with pytest-xdist
 uv run pytest
+
+# Invoke pytest in a single process, e.g. for debugging
+uv run pytest -n 0
 ```
 
 
@@ -48,6 +54,9 @@ uv run pytest
 ```shell
 # Add a new package to the project
 uv add <package>
+
+# Add a development tool, which is not installed with the package
+uv add --dev <package>
 
 # Remove a package from the project
 uv remove <package>
