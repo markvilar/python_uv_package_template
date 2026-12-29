@@ -26,6 +26,7 @@ dev = [
 ]
 
 [project.scripts]
+libtemp = "libtemp.cli.entrypoint:cli"
 entrypoint = "libtemp.entrypoint:main"
 example_script = "scripts.example:main"
 
