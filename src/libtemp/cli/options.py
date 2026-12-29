@@ -5,7 +5,10 @@ At module level it imports only the standard library and click, so that
 """
 
 from collections.abc import Callable
-from typing import TYPE_CHECKING, Any
+from typing import (
+    TYPE_CHECKING,
+    Any,
+)
 
 import click
 

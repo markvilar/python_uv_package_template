@@ -43,6 +43,13 @@ package = true
 [tool.ruff]
 line-length = 80
 
+[tool.ruff.lint]
+extend-select = ["I"] # sort imports, and merge those from the same module
+
+[tool.ruff.lint.isort]
+# One statement per module, also for the names imported with an alias.
+combine-as-imports = true
+
 [tool.mypy]
 plugins = ["pydantic.mypy"]
 
