@@ -73,7 +73,7 @@ class Logger(Protocol):
         ...
 
     @staticmethod
-    def silent() -> "Logger":
+    def silent() -> Logger:
         """
         Return the logger that drops every line, the default logger.
 

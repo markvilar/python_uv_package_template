@@ -33,7 +33,7 @@ def verbose_option[F: Callable[..., Any]](function: F) -> F:
     return decorator(function)
 
 
-def resolve_log_level(verbose: bool) -> "LogLevel":
+def resolve_log_level(verbose: bool) -> LogLevel:
     """
     Resolves the lowest level of the log lines that a command shows.
 
